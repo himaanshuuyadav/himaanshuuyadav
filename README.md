@@ -28,8 +28,8 @@ const Himanshu = {
 
 <div align="center">
   
-  ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=himaanshuuyadav&show_icons=true&hide_title=true&count_private=true&theme=radical&rank_icon=github)
-  [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=himaanshuuyadav&layout=compact&theme=dark)](https://github.com/anuraghazra/github-readme-stats)
+  [![GitHub Stats](https://github-stats-extended.vercel.app/api?username=himaanshuuyadav&custom_title=My%20Github%20Stats&show_icons=true&include_all_commits=true&theme=dark_github)](https://github-stats-extended.vercel.app/api?username=anuraghazra&custom_title=My%20Github%20Stats&show_icons=true&include_all_commits=true&theme=dark_github)
+  [![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=himaanshuuyadav&langs_count=3&theme=dark_github)](https://github-stats-extended.vercel.app/api/top-langs?username=anuraghazra&langs_count=3&theme=dark_github)
 
 </div>
 
