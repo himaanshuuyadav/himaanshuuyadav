@@ -17,14 +17,14 @@ const Himanshu = {
 
 <br>
 
-<h2>⚡ Tech Stack & Tools:</h2>
+<h2>⚡ Tech Stack & Stats:</h2>
 
 [![My Skills](https://skillicons.dev/icons?i=python,flask,git,github,vscode,vercel,html,css,js,kotlin,firebase,gcp)](https://skillicons.dev)
 
 <br>
 
 <!-- GitHub Stats -->
-<h2>📈 GitHub Stats:</h2>
+
 
 <div align="center">
   
@@ -38,8 +38,12 @@ const Himanshu = {
 <!-- Connect with Me -->
 <h2>📫 Connect with Me:</h2>
 
-[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white&logoWidth=20&labelColor=EA4335&color=EA4335)](mailto:himaanshuuyadav.codes@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&logoWidth=20&labelColor=0A66C2&color=0A66C2)](https://linkedin.com/in/himaanshuuyadav)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white&logoWidth=20&labelColor=E4405F&color=E4405F)](https://instagram.com/himaanshuuyadav)
-[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white&logoWidth=20&labelColor=FF0000&color=FF0000)](https://youtube.com/@himaanshuuyadav)
-[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white&logoWidth=20&labelColor=000000&color=000000)](https://x.com/himaanshuuyadav)
+<div align="center">
+
+  [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white&logoWidth=20&labelColor=EA4335&color=EA4335)](mailto:himaanshuuyadav.codes@gmail.com)
+  [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&logoWidth=20&labelColor=0A66C2&color=0A66C2)](https://linkedin.com/in/himaanshuuyadav)
+  [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white&logoWidth=20&labelColor=E4405F&color=E4405F)](https://instagram.com/himaanshuuyadav)
+  [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white&logoWidth=20&labelColor=FF0000&color=FF0000)](https://youtube.com/@himaanshuuyadav)
+  [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white&logoWidth=20&labelColor=000000&color=000000)](https://x.com/himaanshuuyadav)
+
+</div>
